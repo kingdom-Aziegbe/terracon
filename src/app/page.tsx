@@ -141,7 +141,7 @@ export default function Home() {
 
               {/* Source Provider */}
               <div className="flex-1 w-full flex flex-col gap-3">
-                <label className="text-sm font-semibold text-zinc-400 uppercase tracking-widest">Source Provider</label>
+                <label className="text-sm font-semibold text-zinc-400 uppercase tracking-widest text-center md:text-left">Source Provider</label>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-2">
                   {providers.map((p) => (
                     <button
@@ -165,7 +165,7 @@ export default function Home() {
 
               {/* Target Provider */}
               <div className="flex-1 w-full flex flex-col gap-3">
-                <label className="text-sm font-semibold text-zinc-400 uppercase tracking-widest text-right">Target Provider</label>
+                <label className="text-sm font-semibold text-zinc-400 uppercase tracking-widest text-center md:text-right">Target Provider</label>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-2">
                   {providers.map((p) => (
                     <button
@@ -192,7 +192,7 @@ export default function Home() {
 
             {/* Bottom Section: File Upload */}
             <div className="flex flex-col gap-4">
-              <h3 className="text-lg font-semibold text-zinc-200">Upload Script</h3>
+              <h3 className="text-lg font-semibold text-zinc-200 text-center md:text-left">Upload Script</h3>
 
               <input
                 type="file"
